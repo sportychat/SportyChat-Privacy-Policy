@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SportyChat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg-main:    #0D0D14;
+      --bg-card:    #13131E;
+      --bg-elevated:#1C1C2A;
+      --text-on:    #F0F0F8;
+      --text-dim:   #C4C4D4;
+      --text-muted: #8080A0;
+      --text-ghost: #505068;
+      --accent:     #3B82F6;
+      --line:       #252535;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-main);
+      color: var(--text-dim);
+      line-height: 1.65;
+      font-size: 14px;
+      min-height: 100vh;
+      padding: 0 16px;
+    }
+
+    .page {
+      max-width: 672px;
+      margin: 0 auto;
+      padding: 48px 0 80px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .brand-icon {
+      width: 36px; height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #3B82F6, #A855F7);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 14px; font-weight: 700; color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(59,130,246,0.35);
+    }
+    .brand-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-on);
+    }
+
+    .page-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-on);
+      letter-spacing: -0.5px;
+    }
+    .page-meta {
+      font-size: 13px;
+      color: var(--text-ghost);
+      margin-top: 4px;
+      margin-bottom: 32px;
+    }
+
+    .sections { display: flex; flex-direction: column; gap: 32px; }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-on);
+      margin-bottom: 12px;
+    }
+
+    p { color: var(--text-dim); }
+    p + p { margin-top: 12px; }
+
+    ul {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    li { color: var(--text-dim); }
+
+    .label { font-weight: 600; color: var(--text-on); }
+
+    .sub-label {
+      font-weight: 500;
+      color: var(--text-on);
+      margin-bottom: 8px;
+      margin-top: 16px;
+    }
+    .sub-label:first-child { margin-top: 0; }
+
+    .accent-link { color: var(--accent); text-decoration: none; }
+    .accent-link:hover { text-decoration: underline; }
+
+    .contact-card {
+      margin-top: 12px;
+      padding: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      font-size: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .contact-row { display: flex; gap: 8px; }
+    .contact-label { color: var(--text-muted); min-width: 60px; }
+    .contact-val { color: var(--accent); }
+    .contact-val.plain { color: var(--text-on); }
+
+    @media (max-width: 480px) {
+      .page { padding: 32px 0 60px; }
+      .page-title { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <div class="brand">
+    <div class="brand-icon">S</div>
+    <span class="brand-name">SportyChat</span>
+  </div>
+
+  <h1 class="page-title">Privacy Policy</h1>
+  <p class="page-meta">Effective date: May 15, 2026 &middot; Last updated: May 15, 2026</p>
+
+  <div class="sections">
+
+    <section>
+      <h2 class="section-title">1. Introduction</h2>
+      <p>SportyChat (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) is committed to protecting your personal data. This Privacy Policy explains what information we collect, how we use it, who we share it with, and your rights regarding your data.</p>
+      <p>This policy applies to all users of the SportyChat mobile app and web application. By using our Service, you agree to the collection and use of information in accordance with this policy.</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">2. Information We Collect</h2>
+      <p class="sub-label">Information you provide directly:</p>
+      <ul>
+        <li><span class="label">Account data:</span> Name, email address, username, and password (stored as a bcrypt hash &mdash; we never store plaintext passwords).</li>
+        <li><span class="label">Profile data:</span> Profile photo, bio, sports preferences, skill level, and date of birth.</li>
+        <li><span class="label">User content:</span> Posts, comments, match details, community information, and messages you send through the Service.</li>
+        <li><span class="label">Communications:</span> Messages you send to our support team.</li>
+      </ul>
+      <p class="sub-label">Information collected automatically:</p>
+      <ul>
+        <li><span class="label">Location data:</span> Approximate or precise GPS coordinates (with your permission) used to show nearby communities and matches.</li>
+        <li><span class="label">Device information:</span> Device type, operating system, app version, and unique device identifiers.</li>
+        <li><span class="label">Usage data:</span> Features you use, pages you view, actions you take, and time spent in the app.</li>
+        <li><span class="label">Log data:</span> IP address, browser type, referring URLs, and error logs for security and debugging.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="section-title">3. How We Use Your Information</h2>
+      <ul>
+        <li>To create and manage your account and provide the core features of the Service.</li>
+        <li>To show you nearby communities, matches, and athletes based on your location.</li>
+        <li>To personalize your feed and provide AI-powered recommendations (when enabled).</li>
+        <li>To facilitate real-time chat and community interactions.</li>
+        <li>To send push notifications about matches, messages, and community activity (which you can disable in settings).</li>
+        <li>To moderate content and enforce our community guidelines.</li>
+        <li>To improve, analyze, and develop new features of the Service.</li>
+        <li>To detect and prevent fraud, spam, abuse, and security incidents.</li>
+        <li>To comply with legal obligations.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="section-title">4. Location Data</h2>
+      <p>Location data is central to SportyChat&rsquo;s core functionality &mdash; it enables you to find nearby sports communities and matches. We collect location in two ways:</p>
+      <ul style="margin-top:12px">
+        <li><span class="label">Approximate location</span> (derived from IP address): Used even if you deny GPS access, for general regional matching.</li>
+        <li><span class="label">Precise location</span> (GPS): Collected only with your explicit permission. You can revoke this at any time in your device settings.</li>
+      </ul>
+      <p style="margin-top:12px">We do not share your precise real-time location with other users. Only approximate distance (e.g. &ldquo;2.5 km away&rdquo;) is shown publicly. Location data is not sold to third parties.</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">5. AI &amp; Machine Learning</h2>
+      <p>SportyChat uses AI models (Google Gemini and OpenAI GPT-4o) to power features such as feed ranking, community recommendations, and content moderation.</p>
+      <ul style="margin-top:12px">
+        <li>Before sending any data to AI providers, we <span class="label">anonymize or pseudonymize</span> it &mdash; your name, email, and other directly identifying information are never included in AI prompts.</li>
+        <li>We generate and store vector embeddings of your interests and activity to power recommendations. These embeddings are stored in our own database and are never shared externally.</li>
+        <li>AI personalization features can be disabled in <span class="label">Profile &rarr; Settings &rarr; Privacy</span>.</li>
+        <li>You can request deletion of all AI-related profile data via <a class="accent-link" href="mailto:sportychatofficialapp@gmail.com">sportychatofficialapp@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="section-title">6. How We Share Your Information</h2>
+      <p style="font-weight:500;color:var(--text-on);margin-bottom:8px">We do not sell your personal data. We may share data with:</p>
+      <ul>
+        <li><span class="label">Service providers:</span> Third-party vendors that help us operate the Service (e.g., Supabase for authentication, Upstash for caching, Stream.io for chat, Firebase for push notifications). These providers are contractually bound to handle data securely and only for specified purposes.</li>
+        <li><span class="label">Other users:</span> Your profile name, username, profile photo, sports, and community memberships are visible to other users. Your email address is never publicly visible.</li>
+        <li><span class="label">Legal requirements:</span> We may disclose data if required by law, court order, or to protect the rights, property, or safety of SportyChat, our users, or the public.</li>
+        <li><span class="label">Business transfers:</span> In connection with a merger, acquisition, or sale of assets, your data may be transferred. We will notify you before this happens.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="section-title">7. Data Security</h2>
+      <p>We implement industry-standard technical and organizational measures to protect your data:</p>
+      <ul style="margin-top:12px">
+        <li>All data in transit is encrypted using TLS 1.3.</li>
+        <li>Passwords are hashed using bcrypt with a cost factor of 12.</li>
+        <li>Access tokens are short-lived (1 hour) and stored only in memory &mdash; never in localStorage or cookies accessible to JavaScript.</li>
+        <li>Refresh tokens are stored in httpOnly, Secure, SameSite=Strict cookies on web, and in encrypted storage on mobile.</li>
+        <li>Failed login attempts trigger rate limiting and account lockout after 10 consecutive failures.</li>
+        <li>Database data is encrypted at rest (managed by Supabase/PostgreSQL).</li>
+      </ul>
+      <p style="margin-top:12px">Despite these measures, no system is completely secure. In the event of a data breach that affects your rights, we will notify you as required by applicable law.</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">8. Data Retention</h2>
+      <ul>
+        <li>Your account data is retained for as long as your account is active.</li>
+        <li>When you delete your account, your profile is anonymized within 30 days: your name is replaced with &ldquo;Deleted User&rdquo;, email is hashed, and personally identifying fields are cleared.</li>
+        <li>User content (posts, match records) may be retained in anonymized form for platform integrity.</li>
+        <li>AI embeddings and personalization data are permanently deleted within 7 days of account deletion.</li>
+        <li>Server logs are retained for up to 90 days for security monitoring.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="section-title">9. Your Rights</h2>
+      <p>Depending on your jurisdiction, you may have the following rights:</p>
+      <ul style="margin-top:12px">
+        <li><span class="label">Access:</span> Request a copy of the personal data we hold about you.</li>
+        <li><span class="label">Correction:</span> Request correction of inaccurate or incomplete data.</li>
+        <li><span class="label">Deletion:</span> Request deletion of your personal data (&ldquo;right to be forgotten&rdquo;).</li>
+        <li><span class="label">Portability:</span> Receive your data in a structured, machine-readable format.</li>
+        <li><span class="label">Objection:</span> Object to processing of your data for direct marketing or profiling.</li>
+        <li><span class="label">Restriction:</span> Request that we limit the processing of your data.</li>
+        <li><span class="label">Withdraw consent:</span> Withdraw consent for data processing where consent is the legal basis.</li>
+      </ul>
+      <p style="margin-top:12px">To exercise any of these rights, email <a class="accent-link" href="mailto:sportychatofficialapp@gmail.com">sportychatofficialapp@gmail.com</a>. We will respond within 30 days. You can also manage most of these directly in <span class="label">Profile &rarr; Settings &rarr; Privacy</span>.</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">10. Cookies &amp; Tracking</h2>
+      <p>The SportyChat web app uses the following:</p>
+      <ul style="margin-top:12px">
+        <li><span class="label">Essential cookies:</span> httpOnly refresh token cookie required for authentication. Cannot be disabled.</li>
+        <li><span class="label">Analytics:</span> We may use privacy-respecting analytics to understand aggregate usage patterns. No cross-site tracking.</li>
+      </ul>
+      <p style="margin-top:12px">The mobile app does not use browser cookies. Firebase Cloud Messaging uses a device token for push notifications, which you can revoke by disabling notifications in device settings.</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">11. Children&rsquo;s Privacy</h2>
+      <p>SportyChat is not directed to children under 13 years of age. We do not knowingly collect personal data from children under 13. If we become aware that a child under 13 has provided us with personal data, we will take steps to delete it. If you believe a child under 13 has registered, please contact <a class="accent-link" href="mailto:sportychatofficialapp@gmail.com">sportychatofficialapp@gmail.com</a>.</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">12. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. We will notify you of significant changes via email or in-app notification at least 14 days before the changes take effect. The &ldquo;Last updated&rdquo; date at the top of this page reflects the most recent revision.</p>
+      <p>Continued use of the Service after changes take effect constitutes your acceptance of the updated policy.</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">13. Contact Us</h2>
+      <p>For privacy-related questions, data requests, or concerns:</p>
+      <div class="contact-card">
+        <div class="contact-row"><span class="contact-label">Privacy:</span><span class="contact-val">sportychatofficialapp@gmail.com</span></div>
+        <div class="contact-row"><span class="contact-label">Support:</span><span class="contact-val">sportychatofficialapp@gmail.com</span></div>
+        <div class="contact-row"><span class="contact-label">Legal:</span><span class="contact-val">sportychatofficialapp@gmail.com</span></div>
+        <div class="contact-row"><span class="contact-label">Website:</span><span class="contact-val plain">sportychat.app</span></div>
+      </div>
+      <p style="margin-top:16px">You also have the right to lodge a complaint with your local data protection authority if you believe your rights have been violated.</p>
+    </section>
+
+  </div>
+</div>
+</body>
+</html>
